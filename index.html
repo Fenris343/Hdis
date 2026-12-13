@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101812">
+<title>С днём рождения, Магомедхабиб!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+:root{--night:#0b130f;--gold:#e4c47a;--cream:#fff8e9;--muted:#e0dfd1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+.hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:80px 22px 65px;background:linear-gradient(180deg,rgba(7,14,10,.48),rgba(7,14,10,.7) 45%,#0b130f 100%),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2200&q=90') center/cover}
+.hero:before{content:"";position:absolute;inset:0;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23e4c47a' stroke-width='1'%3E%3Cpath d='M50 3 97 50 50 97 3 50Z M50 19 81 50 50 81 19 50Z M50 35 65 50 50 65 35 50Z'/%3E%3C/g%3E%3C/svg%3E")}
+.content{position:relative;z-index:2;max-width:950px}.ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);font-size:11px;letter-spacing:.28em;text-transform:uppercase}.ornament:before,.ornament:after{content:"";height:1px;width:55px;background:linear-gradient(90deg,transparent,var(--gold))}.ornament:after{transform:rotate(180deg)}
+h1{font:600 clamp(43px,8vw,88px)/1.08 'Playfair Display',Georgia,serif;margin:27px 0 12px;text-shadow:0 4px 35px #0008}h1 span{display:block;color:var(--gold)}.age{font:600 clamp(76px,15vw,150px)/1 'Playfair Display',Georgia,serif;color:transparent;-webkit-text-stroke:1px var(--gold);margin:10px 0 20px;letter-spacing:.02em}.subtitle{font-size:clamp(15px,2vw,19px);color:#f3ecda;max-width:650px;margin:0 auto;line-height:1.8}
+.divider{width:100px;height:1px;background:var(--gold);margin:30px auto;position:relative}.divider:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#101812;padding:0 10px;color:var(--gold)}
+.btn{margin-top:32px;border:1px solid var(--gold);background:var(--gold);color:#172017;padding:15px 25px;font:800 12px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s}.btn:hover{background:transparent;color:var(--gold);transform:translateY(-3px)}
+.scroll{position:absolute;bottom:22px;left:0;right:0;color:#e9dfc7;font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+section{padding:85px 22px}.wish{max-width:850px;margin:auto;text-align:center}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.25em;text-transform:uppercase}.wish h2{font:600 clamp(32px,5vw,52px)/1.2 'Playfair Display',Georgia,serif;margin:16px 0 25px}.wish p{font-size:16px;line-height:2;color:var(--muted);margin:0 auto 15px;max-width:760px}.wish strong{color:var(--gold);font-weight:700}
+.values{background:#121e17;border-top:1px solid #d6b66b22;border-bottom:1px solid #d6b66b22}.grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{border:1px solid #d6b66b35;padding:24px 12px;text-align:center;background:linear-gradient(145deg,#1b2b20,#111b15)}.tile .symbol{font-size:27px;color:var(--gold)}.tile h3{font:600 19px 'Playfair Display',Georgia,serif;margin:10px 0 5px}.tile p{color:#bfc7b8;font-size:12px;margin:0}
+.closing{text-align:center;background:radial-gradient(ellipse at center,#1d3425 0%,#0b130f 70%)}.closing h2{font:600 clamp(30px,5vw,52px)/1.3 'Playfair Display',Georgia,serif;max-width:780px;margin:15px auto;color:var(--cream)}.closing h2 em{color:var(--gold);font-style:normal}.signature{color:var(--gold);letter-spacing:.15em;font-size:11px;margin-top:30px}
+footer{text-align:center;padding:22px;color:#929e91;font-size:11px;border-top:1px solid #ffffff12}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
+.hidden-message{display:none;max-width:760px;margin:28px auto 0;padding:24px;border:1px solid #e4c47a66;background:#0c1711dd;color:#fff4dc;line-height:1.8;animation:rise .8s ease both}
+.hidden-message.show{display:block}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.hero{min-height:94svh;background-position:57% center}.grid{grid-template-columns:repeat(2,1fr)}section{padding:68px 20px}.wish p{font-size:14px}.ornament{letter-spacing:.16em;font-size:9px}.ornament:before,.ornament:after{width:25px}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<main>
+<section class="hero">
+ <div class="content">
+  <div class="ornament">Дагестан · С любовью и уважением</div>
+  <h1>С днём рождения,<span>Магомедхабиб!</span></h1>
+  <div class="age">20</div>
+  <p class="subtitle">Сегодня особенный день — начинается новая глава твоей жизни. Пусть она будет яркой, счастливой и полной больших побед!</p>
+  <button class="btn" id="surprise">Открыть поздравление ✦</button>
+  <div class="hidden-message" id="message">
+   Магомедхабиб, с твоим двадцатилетием! Пусть Всевышний дарует тебе крепкое здоровье, долгую и благополучную жизнь, баракат в каждом деле и людей с добрыми сердцами рядом. Пусть родители всегда радуются твоим успехам, мечты становятся целями, а цели — достижениями. Не теряй свой характер, уважай свои корни и смело иди вперёд. Пусть впереди ждут только хорошие новости, искренние улыбки и большие возможности!
+  </div>
+ </div>
+ <div class="scroll">Листай вниз · Твоё поздравление продолжается</div>
+</section>
+<section>
+ <div class="wish">
+  <div class="eyebrow">От всего сердца</div>
+  <h2>20 лет — время больших возможностей</h2>
+  <p>Желаем тебе уверенно идти к своим мечтам, не бояться трудностей и всегда верить в себя. Пусть рядом будут верные друзья, в доме царят мир и достаток, а каждый новый день приносит повод для благодарности.</p>
+  <div class="divider"></div>
+  <p>Пусть твоя сила будет в характере, мудрость — в решениях, а доброта — в сердце. <strong>Пусть всё задуманное сбудется самым лучшим образом!</strong></p>
+ </div>
+</section>
+<section class="values">
+ <div class="grid">
+  <article class="tile"><div class="symbol">✧</div><h3>Здоровья</h3><p>Крепкого тела и спокойствия души</p></article>
+  <article class="tile"><div class="symbol">⌂</div><h3>Семьи</h3><p>Тепла, любви и благополучия</p></article>
+  <article class="tile"><div class="symbol">⛰</div><h3>Успеха</h3><p>Больших побед и смелых целей</p></article>
+  <article class="tile"><div class="symbol">☼</div><h3>Счастья</h3><p>Радости в каждом новом дне</p></article>
+ </div>
+</section>
+<section class="closing">
+ <div class="eyebrow">Твои корни · Твоя сила · Твой путь</div>
+ <h2>Пусть твой путь будет таким же величественным, <em>как горы Дагестана!</em></h2>
+ <div class="divider"></div>
+ <p class="subtitle">С двадцатилетием, Магомедхабиб! Пусть впереди будет ещё больше поводов гордиться собой.</p>
+ <div class="signature">С ДНЁМ РОЖДЕНИЯ · 20 ЛЕТ</div>
+</section>
+</main>
+<footer>Сделано с теплом и уважением · Для Магомедхабиба ♡</footer>
+<script>
+const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');let pieces=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+addEventListener('resize',resize);resize();
+function burst(){const colors=['#e4c47a','#f7e7b5','#91a98c','#fff8e9'];for(let i=0;i<170;i++)pieces.push({x:innerWidth/2,y:innerHeight*.42,vx:(Math.random()-.5)*9,vy:Math.random()*-9-2,g:.13+Math.random()*.1,s:2+Math.random()*4,r:Math.random()*6,c:colors[i%colors.length],life:150+Math.random()*80})}
+function animate(){ctx.clearRect(0,0,innerWidth,innerHeight);pieces=pieces.filter(p=>p.life-->0&&p.y<innerHeight+30);for(const p of pieces){p.x+=p.vx;p.y+=p.vy;p.vy+=p.g;p.r+=.08;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.s,-p.s/2,p.s*2,p.s);ctx.restore()}requestAnimationFrame(animate)}animate();
+document.getElementById('surprise').addEventListener('click',()=>{document.getElementById('message').classList.add('show');document.getElementById('surprise').textContent='С праздником! ♡';burst()});
+</script>
+</body>
+</html>
